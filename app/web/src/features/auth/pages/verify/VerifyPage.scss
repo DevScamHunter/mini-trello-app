@@ -1,0 +1,95 @@
+.verifyPage {
+  height: 100%;
+  background: #ffffff;
+}
+
+.verifyPage__canvas {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px;
+}
+
+.verifyPage__card {
+  width: 380px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 26px 22px 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.verifyPage__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.verifyPage__subtitle {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+.verifyPage__input {
+  height: 34px;
+  border-radius: 2px;
+  border: 1px solid #9ca3af;
+  padding: 0 10px;
+  outline: none;
+  font-size: 12px;
+
+  &:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+  }
+}
+
+.verifyPage__button {
+  width: 100%;
+  height: 36px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 2px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+
+  &:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+  }
+}
+
+.verifyPage__error {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #dc2626;
+  text-align: left;
+}
+
+.verifyPage__footer {
+  margin-top: 14px;
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.verifyPage__link {
+  color: #2563eb;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.verifyPage__captcha {
+  margin-top: 6px;
+  line-height: 1.35;
+}

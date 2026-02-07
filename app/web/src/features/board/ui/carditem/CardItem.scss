@@ -1,0 +1,12 @@
+.cardItem {
+  background: #ffffff;
+  color: #111827;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 13px;
+  cursor: pointer;
+
+  &:hover {
+    background: #f3f4f6;
+  }
+}
