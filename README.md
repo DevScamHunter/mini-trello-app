@@ -112,7 +112,7 @@ NOT IMPLEMENTED (OUT OF SCOPE)
 RUNNING THE PROJECT
 
 Backend
-cd backend
+cd api
 npm install
 npm run dev
 
@@ -122,7 +122,7 @@ JWT_SECRET=your_secret_key
 FIREBASE_SERVICE_ACCOUNT_PATH=./firebase-service-account.json
 
 Frontend
-cd frontend
+cd web
 npm install
 npm run dev
 
